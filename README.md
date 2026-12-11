@@ -18,6 +18,7 @@ crime revenue, disease risk and the loss of ecosystems people depend on.
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green)](#data-licence-and-citation)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22902819.svg)](https://doi.org/10.5281/zenodo.22902819)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=wildlife-trade-cases)
 
 [Open the Atlas](https://tarunv13.github.io/ichnic/) ·
 [Risk pathways](https://tarunv13.github.io/ichnic/pathways.html) ·
