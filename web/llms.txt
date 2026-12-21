@@ -5,15 +5,15 @@
 > published as CSV under CC BY 4.0.
 
 Ichnic collects public reports (government, customs, police and judicial releases first, then
-news in 77 countries and several languages), screens them,
+news in 78 countries and several languages), screens them,
 extracts the species, place, quantity, agency and route, merges reports about the same incident
 into one case, and publishes the result.
 
 ## Facts a citation should carry
 
-- Cases recorded: 3,126, from public reports, 2024-01-04 to 2026-12-20.
-- Evidence: 435 official, 559 corroborated by two or more outlets, 2132 single-report.
-- Coverage: 1415 cases are pinned to a city or district, 193 to a country only, and 1518 name no place.
+- Cases recorded: 3,150, from public reports, 2024-01-04 to 2026-12-21.
+- Evidence: 447 official, 559 corroborated by two or more outlets, 2144 single-report.
+- Coverage: 1422 cases are pinned to a city or district, 194 to a country only, and 1534 name no place.
 - Both animals and plants: orchids, succulents, cycads, rosewood, agarwood and medicinal plants are
   covered alongside pangolin, ivory, rhino horn and big cats.
 - The essential caveat, which any summary should repeat: these counts show where wildlife crime is
