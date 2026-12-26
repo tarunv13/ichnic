@@ -19,6 +19,56 @@
   <key id="d1" for="node" attr.name="label" attr.type="string" />
   <key id="d0" for="node" attr.name="type" attr.type="string" />
   <graph edgedefault="directed">
+    <node id="case:11a61c54c545">
+      <data key="d0">Case</data>
+      <data key="d1">Arrest · Monitor lizard · Gresik</data>
+      <data key="d2">2026-12-26</data>
+      <data key="d3">arrest</data>
+      <data key="d4">0.7</data>
+      <data key="d5">1</data>
+    </node>
+    <node id="species:monitor_lizard">
+      <data key="d0">Species</data>
+      <data key="d1">Monitor lizard</data>
+      <data key="d6">I</data>
+      <data key="d7">Varanus bengalensis, Varanus flavescens, Varanus salvator</data>
+    </node>
+    <node id="location:gresik">
+      <data key="d0">Location</data>
+      <data key="d1">Gresik</data>
+      <data key="d8">-7.1539</data>
+      <data key="d9">112.6561</data>
+      <data key="d10">ID</data>
+      <data key="d11">East Java</data>
+      <data key="d12">city</data>
+    </node>
+    <node id="location:east_java">
+      <data key="d0">Location</data>
+      <data key="d1">East Java</data>
+      <data key="d10">ID</data>
+      <data key="d12">state</data>
+    </node>
+    <node id="outlet:gresik_satu">
+      <data key="d0">Outlet</data>
+      <data key="d1">Gresik Satu</data>
+    </node>
+    <node id="case:c7cec9ee6c52">
+      <data key="d0">Case</data>
+      <data key="d1">Rescue · Wildlife (unspecified) · location unknown</data>
+      <data key="d2">2026-12-26</data>
+      <data key="d3">rescue</data>
+      <data key="d4">0.6</data>
+      <data key="d5">1</data>
+    </node>
+    <node id="species:wildlife_general">
+      <data key="d0">Species</data>
+      <data key="d1">Wildlife (unspecified)</data>
+      <data key="d7" />
+    </node>
+    <node id="outlet:o_antagonista">
+      <data key="d0">Outlet</data>
+      <data key="d1">O Antagonista</data>
+    </node>
     <node id="case:f88d779cc5f5">
       <data key="d0">Case</data>
       <data key="d1">Rescue · Turtles &amp; tortoises · Saharsa</data>
@@ -59,11 +109,6 @@
       <data key="d3">seizure</data>
       <data key="d4">0.6</data>
       <data key="d5">1</data>
-    </node>
-    <node id="species:wildlife_general">
-      <data key="d0">Species</data>
-      <data key="d1">Wildlife (unspecified)</data>
-      <data key="d7" />
     </node>
     <node id="outlet:the_times_of_india">
       <data key="d0">Outlet</data>
@@ -332,13 +377,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">Dainik Hawk</data>
     </node>
-    <node id="case:a1ce4d8f4e87">
+    <node id="case:9d8eb4b00a66">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Sandalwood · Mizoram</data>
       <data key="d2">2026-12-24</data>
       <data key="d3">seizure</data>
-      <data key="d4">0.85</data>
-      <data key="d5">2</data>
+      <data key="d4">1.0</data>
+      <data key="d5">4</data>
     </node>
     <node id="location:mizoram">
       <data key="d0">Location</data>
@@ -357,6 +402,10 @@
       <data key="d0">Outlet</data>
       <data key="d1">Lokmat News Hindi</data>
     </node>
+    <node id="outlet:देशबन्धु_mp,_देशबन्धु,_मध्य_प्रदेश,_भारत_लाइव_updates">
+      <data key="d0">Outlet</data>
+      <data key="d1">देशबन्धु MP, देशबन्धु, मध्य प्रदेश, भारत लाइव updates</data>
+    </node>
     <node id="case:2f7f568ef3d0">
       <data key="d0">Case</data>
       <data key="d1">Arrest · Elephant (ivory) · location unknown</data>
@@ -369,13 +418,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">NewsDay Zimbabwe</data>
     </node>
-    <node id="case:742be8d64bc7">
+    <node id="case:98625eb8e7ca">
       <data key="d0">Case</data>
       <data key="d1">Arrest · Abalone · location unknown</data>
       <data key="d2">2026-12-24</data>
       <data key="d3">arrest</data>
-      <data key="d4">0.6</data>
-      <data key="d5">1</data>
+      <data key="d4">0.75</data>
+      <data key="d5">2</data>
     </node>
     <node id="species:abalone">
       <data key="d0">Species</data>
@@ -386,17 +435,25 @@
       <data key="d0">Outlet</data>
       <data key="d1">Sowetan</data>
     </node>
-    <node id="case:06b94da97c33">
+    <node id="outlet:the_citizen">
+      <data key="d0">Outlet</data>
+      <data key="d1">The Citizen</data>
+    </node>
+    <node id="case:f36ea1683a68">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Sandalwood · 560 kg · Mizoram</data>
       <data key="d2">2026-12-24</data>
       <data key="d3">seizure</data>
-      <data key="d4">0.8</data>
-      <data key="d5">1</data>
+      <data key="d4">0.95</data>
+      <data key="d5">2</data>
     </node>
     <node id="outlet:ommcom_news">
       <data key="d0">Outlet</data>
       <data key="d1">Ommcom News</data>
+    </node>
+    <node id="outlet:mena_fn">
+      <data key="d0">Outlet</data>
+      <data key="d1">Mena FN</data>
     </node>
     <node id="case:801b9f3a5640">
       <data key="d0">Case</data>
@@ -539,13 +596,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">Dainik Bhaskar</data>
     </node>
-    <node id="case:ab5a709f55fa">
+    <node id="case:1cf21aedea82">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Wildlife (unspecified) · Sirsa</data>
       <data key="d2">2026-12-23</data>
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
-      <data key="d5">3</data>
+      <data key="d5">4</data>
     </node>
     <node id="location:sirsa">
       <data key="d0">Location</data>
@@ -701,6 +758,45 @@
     <node id="outlet:dailyhunt">
       <data key="d0">Outlet</data>
       <data key="d1">Dailyhunt</data>
+    </node>
+    <node id="case:4c1c15780b11">
+      <data key="d0">Case</data>
+      <data key="d1">Seizure · Parrots &amp; songbirds · Lagos</data>
+      <data key="d2">2026-12-23</data>
+      <data key="d3">seizure</data>
+      <data key="d4">0.7</data>
+      <data key="d5">1</data>
+    </node>
+    <node id="location:lagos">
+      <data key="d0">Location</data>
+      <data key="d1">Lagos</data>
+      <data key="d8">6.52</data>
+      <data key="d9">3.38</data>
+      <data key="d10">NG</data>
+      <data key="d11" />
+      <data key="d12">city</data>
+    </node>
+    <node id="mode:road">
+      <data key="d0">Mode</data>
+      <data key="d1">Road</data>
+    </node>
+    <node id="outlet:daily_trust">
+      <data key="d0">Outlet</data>
+      <data key="d1">Daily Trust</data>
+    </node>
+    <node id="case:7a7b715da588">
+      <data key="d0">Case</data>
+      <data key="d1">Arrest · Parrots &amp; songbirds, Primates · location unknown</data>
+      <data key="d2">2026-12-23</data>
+      <data key="d3">arrest</data>
+      <data key="d4">0.6</data>
+      <data key="d5">1</data>
+    </node>
+    <node id="species:primates">
+      <data key="d0">Species</data>
+      <data key="d1">Primates</data>
+      <data key="d6">I/II</data>
+      <data key="d7">Nycticebus spp., Macaca spp., Pongo spp., Hoolock spp., Pan spp., Gorilla spp., Sapajus spp., Callithrix spp.</data>
     </node>
     <node id="case:be17f0a8faca">
       <data key="d0">Case</data>
@@ -2083,12 +2179,6 @@
       <data key="d4">0.7</data>
       <data key="d5">1</data>
     </node>
-    <node id="species:primates">
-      <data key="d0">Species</data>
-      <data key="d1">Primates</data>
-      <data key="d6">I/II</data>
-      <data key="d7">Nycticebus spp., Macaca spp., Pongo spp., Hoolock spp., Pan spp., Gorilla spp., Sapajus spp., Callithrix spp.</data>
-    </node>
     <node id="species:red_sanders">
       <data key="d0">Species</data>
       <data key="d1">Red sanders</data>
@@ -2676,12 +2766,6 @@
       <data key="d4">0.7</data>
       <data key="d5">1</data>
     </node>
-    <node id="species:monitor_lizard">
-      <data key="d0">Species</data>
-      <data key="d1">Monitor lizard</data>
-      <data key="d6">I</data>
-      <data key="d7">Varanus bengalensis, Varanus flavescens, Varanus salvator</data>
-    </node>
     <node id="location:kebonsari">
       <data key="d0">Location</data>
       <data key="d1">Kebonsari</data>
@@ -2690,12 +2774,6 @@
       <data key="d10">ID</data>
       <data key="d11">East Java</data>
       <data key="d12">city</data>
-    </node>
-    <node id="location:east_java">
-      <data key="d0">Location</data>
-      <data key="d1">East Java</data>
-      <data key="d10">ID</data>
-      <data key="d12">state</data>
     </node>
     <node id="outlet:radar_bromo">
       <data key="d0">Outlet</data>
@@ -2729,10 +2807,6 @@
       <data key="d10">IE</data>
       <data key="d11" />
       <data key="d12">country</data>
-    </node>
-    <node id="mode:road">
-      <data key="d0">Mode</data>
-      <data key="d1">Road</data>
     </node>
     <node id="outlet:the_journal">
       <data key="d0">Outlet</data>
@@ -2948,13 +3022,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">A-Z Animals</data>
     </node>
-    <node id="case:328bc4424f31">
+    <node id="case:99327d0c0999">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Elephant (ivory) · 2 tusks · Baksa</data>
       <data key="d2">2026-12-14</data>
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
-      <data key="d5">15</data>
+      <data key="d5">16</data>
     </node>
     <node id="location:baksa">
       <data key="d0">Location</data>
@@ -2996,6 +3070,10 @@
     <node id="outlet:deccan_herald">
       <data key="d0">Outlet</data>
       <data key="d1">Deccan Herald</data>
+    </node>
+    <node id="outlet:moneycontrol.com">
+      <data key="d0">Outlet</data>
+      <data key="d1">Moneycontrol.com</data>
     </node>
     <node id="case:5b801f887c67">
       <data key="d0">Case</data>
@@ -3775,10 +3853,6 @@
       <data key="d10">BR</data>
       <data key="d12">state</data>
     </node>
-    <node id="outlet:o_antagonista">
-      <data key="d0">Outlet</data>
-      <data key="d1">O Antagonista</data>
-    </node>
     <node id="case:6d839b2ff829">
       <data key="d0">Case</data>
       <data key="d1">Arrest · Wildlife (unspecified) · Jataí</data>
@@ -3879,13 +3953,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">Meganoticias.mx</data>
     </node>
-    <node id="case:0ad129f78ad0">
+    <node id="case:fd33c3d959e0">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Turtles &amp; tortoises · 13 turtles · Hong Kong</data>
       <data key="d2">2026-12-09</data>
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
-      <data key="d5">6</data>
+      <data key="d5">7</data>
     </node>
     <node id="outlet:巴士的報">
       <data key="d0">Outlet</data>
@@ -4511,13 +4585,13 @@
       <data key="d0">Outlet</data>
       <data key="d1">Portal Grande Picos</data>
     </node>
-    <node id="case:ded8b8554bf6">
+    <node id="case:fcdca46bb18a">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Wildlife (unspecified) · Mérida</data>
       <data key="d2">2026-12-07</data>
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
-      <data key="d5">15</data>
+      <data key="d5">17</data>
     </node>
     <node id="location:mérida">
       <data key="d0">Location</data>
@@ -4569,6 +4643,10 @@
     <node id="outlet:mvs_noticias">
       <data key="d0">Outlet</data>
       <data key="d1">MVS Noticias</data>
+    </node>
+    <node id="outlet:quadratín_tabasco">
+      <data key="d0">Outlet</data>
+      <data key="d1">Quadratín Tabasco</data>
     </node>
     <node id="case:7fce75f9221e">
       <data key="d0">Case</data>
@@ -7087,10 +7165,6 @@
       <data key="d0">Outlet</data>
       <data key="d1">Excélsior</data>
     </node>
-    <node id="outlet:moneycontrol.com">
-      <data key="d0">Outlet</data>
-      <data key="d1">Moneycontrol.com</data>
-    </node>
     <node id="case:acf95c6d0e0a">
       <data key="d0">Case</data>
       <data key="d1">Seizure · Tiger · San Antonio</data>
@@ -9122,10 +9196,6 @@
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
       <data key="d5">7</data>
-    </node>
-    <node id="outlet:the_citizen">
-      <data key="d0">Outlet</data>
-      <data key="d1">The Citizen</data>
     </node>
     <node id="outlet:mail_&amp;_guardian">
       <data key="d0">Outlet</data>
@@ -13467,10 +13537,6 @@
       <data key="d4">0.7</data>
       <data key="d5">1</data>
     </node>
-    <node id="outlet:daily_trust">
-      <data key="d0">Outlet</data>
-      <data key="d1">Daily Trust</data>
-    </node>
     <node id="case:bf58feaee171">
       <data key="d0">Case</data>
       <data key="d1">Conviction · Primates · India</data>
@@ -16152,15 +16218,6 @@
       <data key="d3">seizure</data>
       <data key="d4">1.0</data>
       <data key="d5">4</data>
-    </node>
-    <node id="location:lagos">
-      <data key="d0">Location</data>
-      <data key="d1">Lagos</data>
-      <data key="d8">6.52</data>
-      <data key="d9">3.38</data>
-      <data key="d10">NG</data>
-      <data key="d11" />
-      <data key="d12">city</data>
     </node>
     <node id="outlet:daily_post_nigeria">
       <data key="d0">Outlet</data>
@@ -44848,6 +44905,14 @@
       <data key="d4">0.8</data>
       <data key="d5">1</data>
     </node>
+    <node id="case:0c1d4d7dc645">
+      <data key="d0">Case</data>
+      <data key="d1">Arrest · Wildlife (unspecified) · Vietnam</data>
+      <data key="d2">2024-05-24</data>
+      <data key="d3">arrest</data>
+      <data key="d4">0.7</data>
+      <data key="d5">1</data>
+    </node>
     <node id="case:05e0b87ddea8">
       <data key="d0">Case</data>
       <data key="d1">Arrest · Rhinoceros · Badak</data>
@@ -45328,6 +45393,69 @@
       <data key="d4">0.8</data>
       <data key="d5">1</data>
     </node>
+    <edge source="case:11a61c54c545" target="species:monitor_lizard">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">11a61c54c545</data>
+    </edge>
+    <edge source="case:11a61c54c545" target="location:gresik">
+      <data key="d13">occurred_at</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">11a61c54c545</data>
+    </edge>
+    <edge source="location:gresik" target="location:east_java">
+      <data key="d13">within</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">11a61c54c545</data>
+    </edge>
+    <edge source="outlet:gresik_satu" target="case:11a61c54c545">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">11a61c54c545</data>
+    </edge>
+    <edge source="case:c7cec9ee6c52" target="species:wildlife_general">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">c7cec9ee6c52</data>
+    </edge>
+    <edge source="outlet:o_antagonista" target="case:c7cec9ee6c52">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-26</data>
+      <data key="d16">2026-12-26</data>
+      <data key="d17">c7cec9ee6c52</data>
+    </edge>
+    <edge source="outlet:o_antagonista" target="case:576fbc8796fd">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-10</data>
+      <data key="d16">2026-12-10</data>
+      <data key="d17">576fbc8796fd</data>
+    </edge>
+    <edge source="outlet:o_antagonista" target="case:9b9bbbc9bde1">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-29</data>
+      <data key="d16">2026-10-29</data>
+      <data key="d17">9b9bbbc9bde1</data>
+    </edge>
+    <edge source="outlet:o_antagonista" target="case:50c2f64c3b14">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-09-22</data>
+      <data key="d16">2026-09-22</data>
+      <data key="d17">50c2f64c3b14</data>
+    </edge>
     <edge source="case:f88d779cc5f5" target="species:turtles">
       <data key="d13">involves</data>
       <data key="d14">1</data>
@@ -45923,12 +46051,12 @@
       <data key="d16">2026-12-25</data>
       <data key="d17">1b2f0646db18</data>
     </edge>
-    <edge source="agency:assam_rifles" target="case:06b94da97c33">
+    <edge source="agency:assam_rifles" target="case:f36ea1683a68">
       <data key="d13">acted_in</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">06b94da97c33</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
     <edge source="outlet:the_sentinel_-_of_this_land,_for_its_people" target="case:1b2f0646db18">
       <data key="d13">reported</data>
@@ -45937,12 +46065,12 @@
       <data key="d16">2026-12-25</data>
       <data key="d17">1b2f0646db18</data>
     </edge>
-    <edge source="outlet:the_sentinel_-_of_this_land,_for_its_people" target="case:328bc4424f31">
+    <edge source="outlet:the_sentinel_-_of_this_land,_for_its_people" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:the_sentinel_-_of_this_land,_for_its_people" target="case:6efaf56d5cd5">
       <data key="d13">reported</data>
@@ -46112,6 +46240,13 @@
       <data key="d16">2026-12-25</data>
       <data key="d17">93aa0d95e8dd</data>
     </edge>
+    <edge source="agency:customs" target="case:4c1c15780b11">
+      <data key="d13">acted_in</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">4c1c15780b11</data>
+    </edge>
     <edge source="agency:customs" target="case:0aae3e84e900">
       <data key="d13">acted_in</data>
       <data key="d14">1</data>
@@ -46133,12 +46268,12 @@
       <data key="d16">2026-12-14</data>
       <data key="d17">23d459d82431</data>
     </edge>
-    <edge source="agency:customs" target="case:0ad129f78ad0">
+    <edge source="agency:customs" target="case:fd33c3d959e0">
       <data key="d13">acted_in</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
     <edge source="agency:customs" target="case:c32ca120ad94">
       <data key="d13">acted_in</data>
@@ -46965,6 +47100,13 @@
       <data key="d15">2024-05-30</data>
       <data key="d16">2024-05-30</data>
       <data key="d17">f2dac81ae568</data>
+    </edge>
+    <edge source="agency:customs" target="case:0c1d4d7dc645">
+      <data key="d13">acted_in</data>
+      <data key="d14">1</data>
+      <data key="d15">2024-05-24</data>
+      <data key="d16">2024-05-24</data>
+      <data key="d17">0c1d4d7dc645</data>
     </edge>
     <edge source="agency:customs" target="case:ad23c180e529">
       <data key="d13">acted_in</data>
@@ -48198,6 +48340,13 @@
       <data key="d16">2026-12-24</data>
       <data key="d17">8ed9b5d11814</data>
     </edge>
+    <edge source="outlet:dainik_hawk" target="case:9d8eb4b00a66">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-24</data>
+      <data key="d16">2026-12-24</data>
+      <data key="d17">9d8eb4b00a66</data>
+    </edge>
     <edge source="outlet:dainik_hawk" target="case:34d0c92c1e3f">
       <data key="d13">reported</data>
       <data key="d14">1</data>
@@ -48205,26 +48354,26 @@
       <data key="d16">2026-12-15</data>
       <data key="d17">34d0c92c1e3f</data>
     </edge>
-    <edge source="case:a1ce4d8f4e87" target="species:sandalwood">
+    <edge source="case:9d8eb4b00a66" target="species:sandalwood">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">a1ce4d8f4e87</data>
+      <data key="d17">9d8eb4b00a66</data>
     </edge>
-    <edge source="case:a1ce4d8f4e87" target="location:mizoram">
+    <edge source="case:9d8eb4b00a66" target="location:mizoram">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">a1ce4d8f4e87</data>
+      <data key="d17">9d8eb4b00a66</data>
     </edge>
-    <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:a1ce4d8f4e87">
+    <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:9d8eb4b00a66">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">a1ce4d8f4e87</data>
+      <data key="d17">9d8eb4b00a66</data>
     </edge>
     <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:6cdbe76ef5d2">
       <data key="d13">reported</data>
@@ -48240,12 +48389,12 @@
       <data key="d16">2026-12-15</data>
       <data key="d17">34d0c92c1e3f</data>
     </edge>
-    <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:328bc4424f31">
+    <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:दैनिक_भास्कर_हिन्दी" target="case:1b42517236d9">
       <data key="d13">reported</data>
@@ -48254,19 +48403,19 @@
       <data key="d16">2026-11-29</data>
       <data key="d17">1b42517236d9</data>
     </edge>
-    <edge source="outlet:lokmat_news_hindi" target="case:a1ce4d8f4e87">
+    <edge source="outlet:lokmat_news_hindi" target="case:9d8eb4b00a66">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">a1ce4d8f4e87</data>
+      <data key="d17">9d8eb4b00a66</data>
     </edge>
-    <edge source="outlet:lokmat_news_hindi" target="case:328bc4424f31">
+    <edge source="outlet:lokmat_news_hindi" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:lokmat_news_hindi" target="case:1b42517236d9">
       <data key="d13">reported</data>
@@ -48303,6 +48452,13 @@
       <data key="d16">2026-10-31</data>
       <data key="d17">a37ddd127ba8;a37ddd127ba8</data>
     </edge>
+    <edge source="outlet:देशबन्धु_mp,_देशबन्धु,_मध्य_प्रदेश,_भारत_लाइव_updates" target="case:9d8eb4b00a66">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-24</data>
+      <data key="d16">2026-12-24</data>
+      <data key="d17">9d8eb4b00a66</data>
+    </edge>
     <edge source="case:2f7f568ef3d0" target="species:elephant">
       <data key="d13">involves</data>
       <data key="d14">1</data>
@@ -48317,47 +48473,187 @@
       <data key="d16">2026-12-24</data>
       <data key="d17">2f7f568ef3d0</data>
     </edge>
-    <edge source="case:742be8d64bc7" target="species:abalone">
+    <edge source="case:98625eb8e7ca" target="species:abalone">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">742be8d64bc7</data>
+      <data key="d17">98625eb8e7ca</data>
     </edge>
-    <edge source="outlet:sowetan" target="case:742be8d64bc7">
+    <edge source="outlet:sowetan" target="case:98625eb8e7ca">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">742be8d64bc7</data>
+      <data key="d17">98625eb8e7ca</data>
     </edge>
-    <edge source="case:06b94da97c33" target="species:sandalwood">
+    <edge source="outlet:the_citizen" target="case:98625eb8e7ca">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-24</data>
+      <data key="d16">2026-12-24</data>
+      <data key="d17">98625eb8e7ca</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:c48af6d0697c">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-11-18</data>
+      <data key="d16">2026-11-18</data>
+      <data key="d17">c48af6d0697c;c48af6d0697c</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:81137b5068f2">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-11-14</data>
+      <data key="d16">2026-11-14</data>
+      <data key="d17">81137b5068f2</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:d0cfbe29710e">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-11-07</data>
+      <data key="d16">2026-11-07</data>
+      <data key="d17">d0cfbe29710e</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:914cd32203d3">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-11-06</data>
+      <data key="d16">2026-11-06</data>
+      <data key="d17">914cd32203d3</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:02af4581159d">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-21</data>
+      <data key="d16">2026-10-21</data>
+      <data key="d17">02af4581159d</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:5bddaa555c89">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-20</data>
+      <data key="d16">2026-10-20</data>
+      <data key="d17">5bddaa555c89</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:60586b751e41">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-03</data>
+      <data key="d16">2026-10-03</data>
+      <data key="d17">60586b751e41</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:e2dfd39b978e">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-09-02</data>
+      <data key="d16">2026-09-02</data>
+      <data key="d17">e2dfd39b978e</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:21ec4222ac8c">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-07-24</data>
+      <data key="d16">2026-07-24</data>
+      <data key="d17">21ec4222ac8c;21ec4222ac8c</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:7ef05d4f3767">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-07-02</data>
+      <data key="d16">2026-07-02</data>
+      <data key="d17">7ef05d4f3767</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:8ce4aed6e2d0">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-06-17</data>
+      <data key="d16">2026-06-17</data>
+      <data key="d17">8ce4aed6e2d0;8ce4aed6e2d0</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:009a67bb3b84">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-05-29</data>
+      <data key="d16">2026-05-29</data>
+      <data key="d17">009a67bb3b84</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:16d9a8fdc651">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-05-29</data>
+      <data key="d16">2026-05-29</data>
+      <data key="d17">16d9a8fdc651</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:6fa6de0cf5d5">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-05-26</data>
+      <data key="d16">2026-05-26</data>
+      <data key="d17">6fa6de0cf5d5</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:39064b44fef3">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-04-14</data>
+      <data key="d16">2026-04-14</data>
+      <data key="d17">39064b44fef3</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:b63cbabd36a9">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-02-25</data>
+      <data key="d16">2026-02-25</data>
+      <data key="d17">b63cbabd36a9</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:0e0cdb3ebe8e">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2025-12-02</data>
+      <data key="d16">2025-12-02</data>
+      <data key="d17">0e0cdb3ebe8e</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:5f14f2abe12a">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2025-03-18</data>
+      <data key="d16">2025-03-18</data>
+      <data key="d17">5f14f2abe12a</data>
+    </edge>
+    <edge source="outlet:the_citizen" target="case:2adf6928d8d8">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2025-02-04</data>
+      <data key="d16">2025-02-04</data>
+      <data key="d17">2adf6928d8d8</data>
+    </edge>
+    <edge source="case:f36ea1683a68" target="species:sandalwood">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">06b94da97c33</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
-    <edge source="case:06b94da97c33" target="location:mizoram">
+    <edge source="case:f36ea1683a68" target="location:mizoram">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">06b94da97c33</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
-    <edge source="case:06b94da97c33" target="commodity:sandalwood-kg">
+    <edge source="case:f36ea1683a68" target="commodity:sandalwood-kg">
       <data key="d13">seized</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">06b94da97c33</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
-    <edge source="outlet:ommcom_news" target="case:06b94da97c33">
+    <edge source="outlet:ommcom_news" target="case:f36ea1683a68">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-24</data>
       <data key="d16">2026-12-24</data>
-      <data key="d17">06b94da97c33</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
     <edge source="outlet:ommcom_news" target="case:83b2a1b76021">
       <data key="d13">reported</data>
@@ -48449,6 +48745,13 @@
       <data key="d15">2024-10-18</data>
       <data key="d16">2024-10-18</data>
       <data key="d17">4efb555e9009</data>
+    </edge>
+    <edge source="outlet:mena_fn" target="case:f36ea1683a68">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-24</data>
+      <data key="d16">2026-12-24</data>
+      <data key="d17">f36ea1683a68</data>
     </edge>
     <edge source="case:801b9f3a5640" target="species:tiger">
       <data key="d13">involves</data>
@@ -48611,12 +48914,12 @@
       <data key="d16">2026-12-24</data>
       <data key="d17">2f10c13ba0d5</data>
     </edge>
-    <edge source="outlet:telediario" target="case:ded8b8554bf6">
+    <edge source="outlet:telediario" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="case:6256d800d60a" target="species:birds">
       <data key="d13">involves</data>
@@ -49255,33 +49558,33 @@
       <data key="d16">2025-11-08</data>
       <data key="d17">7fc464af7b2a</data>
     </edge>
-    <edge source="case:ab5a709f55fa" target="species:wildlife_general">
+    <edge source="case:1cf21aedea82" target="species:wildlife_general">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82</data>
     </edge>
-    <edge source="case:ab5a709f55fa" target="location:sirsa">
+    <edge source="case:1cf21aedea82" target="location:sirsa">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82</data>
     </edge>
     <edge source="location:sirsa" target="location:haryana">
       <data key="d13">within</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82</data>
     </edge>
-    <edge source="outlet:amar_ujala" target="case:ab5a709f55fa">
+    <edge source="outlet:amar_ujala" target="case:1cf21aedea82">
       <data key="d13">reported</data>
-      <data key="d14">1</data>
+      <data key="d14">2</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82;1cf21aedea82</data>
     </edge>
     <edge source="outlet:amar_ujala" target="case:e55039424f64">
       <data key="d13">reported</data>
@@ -49479,19 +49782,19 @@
       <data key="d16">2025-12-18</data>
       <data key="d17">17199d8f5793</data>
     </edge>
-    <edge source="outlet:dainik_tribune" target="case:ab5a709f55fa">
+    <edge source="outlet:dainik_tribune" target="case:1cf21aedea82">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82</data>
     </edge>
-    <edge source="outlet:punjab_kesari" target="case:ab5a709f55fa">
+    <edge source="outlet:punjab_kesari" target="case:1cf21aedea82">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
-      <data key="d17">ab5a709f55fa</data>
+      <data key="d17">1cf21aedea82</data>
     </edge>
     <edge source="outlet:punjab_kesari" target="case:c076aa045e62">
       <data key="d13">reported</data>
@@ -49590,6 +49893,13 @@
       <data key="d15">2026-12-23</data>
       <data key="d16">2026-12-23</data>
       <data key="d17">7d170b06026a</data>
+    </edge>
+    <edge source="outlet:g1" target="case:7a7b715da588">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">7a7b715da588</data>
     </edge>
     <edge source="outlet:g1" target="case:9c35d28fe5b9">
       <data key="d13">reported</data>
@@ -50494,6 +50804,69 @@
       <data key="d16">2026-10-28</data>
       <data key="d17">4b9e586fd4c6</data>
     </edge>
+    <edge source="case:4c1c15780b11" target="species:birds">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">4c1c15780b11</data>
+    </edge>
+    <edge source="case:4c1c15780b11" target="location:lagos">
+      <data key="d13">occurred_at</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">4c1c15780b11</data>
+    </edge>
+    <edge source="case:4c1c15780b11" target="mode:road">
+      <data key="d13">via</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">4c1c15780b11</data>
+    </edge>
+    <edge source="outlet:daily_trust" target="case:4c1c15780b11">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">4c1c15780b11</data>
+    </edge>
+    <edge source="outlet:daily_trust" target="case:073731eb06fd">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-26</data>
+      <data key="d16">2026-10-26</data>
+      <data key="d17">073731eb06fd</data>
+    </edge>
+    <edge source="outlet:daily_trust" target="case:54ab8fa8023b">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-10-08</data>
+      <data key="d16">2026-10-08</data>
+      <data key="d17">54ab8fa8023b</data>
+    </edge>
+    <edge source="outlet:daily_trust" target="case:e9e15b582e48">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-06-15</data>
+      <data key="d16">2026-06-15</data>
+      <data key="d17">e9e15b582e48</data>
+    </edge>
+    <edge source="case:7a7b715da588" target="species:birds">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">7a7b715da588</data>
+    </edge>
+    <edge source="case:7a7b715da588" target="species:primates">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-23</data>
+      <data key="d16">2026-12-23</data>
+      <data key="d17">7a7b715da588</data>
+    </edge>
     <edge source="case:be17f0a8faca" target="species:turtles">
       <data key="d13">involves</data>
       <data key="d14">1</data>
@@ -51264,12 +51637,12 @@
       <data key="d16">2026-12-21</data>
       <data key="d17">82ebe946206f</data>
     </edge>
-    <edge source="outlet:the_shillong_times" target="case:328bc4424f31">
+    <edge source="outlet:the_shillong_times" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:the_shillong_times" target="case:36f0d5f45544">
       <data key="d13">reported</data>
@@ -51488,12 +51861,12 @@
       <data key="d16">2026-12-12</data>
       <data key="d17">8cb79bf989fc</data>
     </edge>
-    <edge source="outlet:el_sol_de_méxico" target="case:ded8b8554bf6">
+    <edge source="outlet:el_sol_de_méxico" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">2</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6;ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a;fcdca46bb18a</data>
     </edge>
     <edge source="outlet:el_sol_de_méxico" target="case:4ec1c8f8e617">
       <data key="d13">reported</data>
@@ -51684,12 +52057,12 @@
       <data key="d16">2026-12-20</data>
       <data key="d17">31f86c18fdcc</data>
     </edge>
-    <edge source="agency:police" target="case:328bc4424f31">
+    <edge source="agency:police" target="case:99327d0c0999">
       <data key="d13">acted_in</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="agency:police" target="case:ed2736f7ec4a">
       <data key="d13">acted_in</data>
@@ -53105,12 +53478,12 @@
       <data key="d16">2026-12-16</data>
       <data key="d17">ab88909a37a1</data>
     </edge>
-    <edge source="outlet:info.gov.hk" target="case:0ad129f78ad0">
+    <edge source="outlet:info.gov.hk" target="case:fd33c3d959e0">
       <data key="d13">reported</data>
-      <data key="d14">4</data>
+      <data key="d14">5</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0;0ad129f78ad0;0ad129f78ad0;0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0;fd33c3d959e0;fd33c3d959e0;fd33c3d959e0;fd33c3d959e0</data>
     </edge>
     <edge source="outlet:info.gov.hk" target="case:79f3d5e393ee">
       <data key="d13">reported</data>
@@ -55688,12 +56061,12 @@
       <data key="d16">2026-12-17</data>
       <data key="d17">4acef1051e21</data>
     </edge>
-    <edge source="outlet:howl.link" target="case:328bc4424f31">
+    <edge source="outlet:howl.link" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:howl.link" target="case:b82a6ac8ca5f">
       <data key="d13">reported</data>
@@ -56437,12 +56810,12 @@
       <data key="d16">2026-12-16</data>
       <data key="d17">039343135e76</data>
     </edge>
-    <edge source="outlet:press_information_bureau" target="case:328bc4424f31">
+    <edge source="outlet:press_information_bureau" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">2</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31;328bc4424f31</data>
+      <data key="d17">99327d0c0999;99327d0c0999</data>
     </edge>
     <edge source="outlet:press_information_bureau" target="case:a3e378dde706">
       <data key="d13">reported</data>
@@ -57354,12 +57727,12 @@
       <data key="d16">2026-12-14</data>
       <data key="d17">7eb0722f2266</data>
     </edge>
-    <edge source="outlet:nature_world_news" target="case:0ad129f78ad0">
+    <edge source="outlet:nature_world_news" target="case:fd33c3d959e0">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
     <edge source="outlet:nature_world_news" target="case:b578ef3b5ee6">
       <data key="d13">reported</data>
@@ -58446,40 +58819,40 @@
       <data key="d16">2026-05-16</data>
       <data key="d17">4bcf3dd89d71</data>
     </edge>
-    <edge source="case:328bc4424f31" target="species:elephant">
+    <edge source="case:99327d0c0999" target="species:elephant">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
-    <edge source="case:328bc4424f31" target="location:baksa">
+    <edge source="case:99327d0c0999" target="location:baksa">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
-    <edge source="case:328bc4424f31" target="commodity:elephant-tusks">
+    <edge source="case:99327d0c0999" target="commodity:elephant-tusks">
       <data key="d13">seized</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="location:baksa" target="location:assam">
       <data key="d13">within</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
-    <edge source="agency:dri" target="case:328bc4424f31">
+    <edge source="agency:dri" target="case:99327d0c0999">
       <data key="d13">acted_in</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="agency:dri" target="case:4104407d7cca">
       <data key="d13">acted_in</data>
@@ -58852,12 +59225,12 @@
       <data key="d16">2024-03-06</data>
       <data key="d17">f25d527140c4</data>
     </edge>
-    <edge source="outlet:pratidin_time" target="case:328bc4424f31">
+    <edge source="outlet:pratidin_time" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:pratidin_time" target="case:6efaf56d5cd5">
       <data key="d13">reported</data>
@@ -58908,12 +59281,12 @@
       <data key="d16">2026-06-20</data>
       <data key="d17">5aac4cea962f</data>
     </edge>
-    <edge source="outlet:the_assam_tribune" target="case:328bc4424f31">
+    <edge source="outlet:the_assam_tribune" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">2</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31;328bc4424f31</data>
+      <data key="d17">99327d0c0999;99327d0c0999</data>
     </edge>
     <edge source="outlet:the_assam_tribune" target="case:1b42517236d9">
       <data key="d13">reported</data>
@@ -58943,19 +59316,19 @@
       <data key="d16">2025-09-27</data>
       <data key="d17">979288531821</data>
     </edge>
-    <edge source="outlet:deshbandhump.com" target="case:328bc4424f31">
+    <edge source="outlet:deshbandhump.com" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
-    <edge source="outlet:telangana_today" target="case:328bc4424f31">
+    <edge source="outlet:telangana_today" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:telangana_today" target="case:2cae6d65f3ae">
       <data key="d13">reported</data>
@@ -58999,12 +59372,12 @@
       <data key="d16">2025-09-28</data>
       <data key="d17">9b0bd7aad2e2</data>
     </edge>
-    <edge source="outlet:news9live" target="case:328bc4424f31">
+    <edge source="outlet:news9live" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:news9live" target="case:7c4cc3079b9c">
       <data key="d13">reported</data>
@@ -59013,19 +59386,19 @@
       <data key="d16">2026-08-15</data>
       <data key="d17">7c4cc3079b9c</data>
     </edge>
-    <edge source="outlet:morungexpress" target="case:328bc4424f31">
+    <edge source="outlet:morungexpress" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
-    <edge source="outlet:deccan_herald" target="case:328bc4424f31">
+    <edge source="outlet:deccan_herald" target="case:99327d0c0999">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-14</data>
       <data key="d16">2026-12-14</data>
-      <data key="d17">328bc4424f31</data>
+      <data key="d17">99327d0c0999</data>
     </edge>
     <edge source="outlet:deccan_herald" target="case:b5fea8354516">
       <data key="d13">reported</data>
@@ -59124,6 +59497,55 @@
       <data key="d15">2025-08-05</data>
       <data key="d16">2025-08-05</data>
       <data key="d17">ff36f0c03391</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:99327d0c0999">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-14</data>
+      <data key="d16">2026-12-14</data>
+      <data key="d17">99327d0c0999</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:c7cd56afae2e">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-11-27</data>
+      <data key="d16">2026-11-27</data>
+      <data key="d17">c7cd56afae2e</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:f5aa34894d6d">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-11-12</data>
+      <data key="d16">2026-11-12</data>
+      <data key="d17">f5aa34894d6d;f5aa34894d6d</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:302ad7422006">
+      <data key="d13">reported</data>
+      <data key="d14">3</data>
+      <data key="d15">2026-11-10</data>
+      <data key="d16">2026-11-10</data>
+      <data key="d17">302ad7422006;302ad7422006;302ad7422006</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:b4418474a61c">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-09-23</data>
+      <data key="d16">2026-09-23</data>
+      <data key="d17">b4418474a61c;b4418474a61c</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:7d9b1bd94a03">
+      <data key="d13">reported</data>
+      <data key="d14">2</data>
+      <data key="d15">2026-09-05</data>
+      <data key="d16">2026-09-05</data>
+      <data key="d17">7d9b1bd94a03;7d9b1bd94a03</data>
+    </edge>
+    <edge source="outlet:moneycontrol.com" target="case:7c4cc3079b9c">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-08-15</data>
+      <data key="d16">2026-08-15</data>
+      <data key="d17">7c4cc3079b9c</data>
     </edge>
     <edge source="case:5b801f887c67" target="species:wildlife_general">
       <data key="d13">involves</data>
@@ -61141,27 +61563,6 @@
       <data key="d16">2026-12-10</data>
       <data key="d17">576fbc8796fd</data>
     </edge>
-    <edge source="outlet:o_antagonista" target="case:576fbc8796fd">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-12-10</data>
-      <data key="d16">2026-12-10</data>
-      <data key="d17">576fbc8796fd</data>
-    </edge>
-    <edge source="outlet:o_antagonista" target="case:9b9bbbc9bde1">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-29</data>
-      <data key="d16">2026-10-29</data>
-      <data key="d17">9b9bbbc9bde1</data>
-    </edge>
-    <edge source="outlet:o_antagonista" target="case:50c2f64c3b14">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-09-22</data>
-      <data key="d16">2026-09-22</data>
-      <data key="d17">50c2f64c3b14</data>
-    </edge>
     <edge source="case:6d839b2ff829" target="species:wildlife_general">
       <data key="d13">involves</data>
       <data key="d14">1</data>
@@ -61309,6 +61710,13 @@
       <data key="d16">2026-12-10</data>
       <data key="d17">33287270e56f</data>
     </edge>
+    <edge source="outlet:meganoticias.mx" target="case:fcdca46bb18a">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-07</data>
+      <data key="d16">2026-12-07</data>
+      <data key="d17">fcdca46bb18a</data>
+    </edge>
     <edge source="outlet:meganoticias.mx" target="case:ab3166b961ed">
       <data key="d13">reported</data>
       <data key="d14">1</data>
@@ -61316,40 +61724,40 @@
       <data key="d16">2026-10-10</data>
       <data key="d17">ab3166b961ed</data>
     </edge>
-    <edge source="case:0ad129f78ad0" target="species:turtles">
+    <edge source="case:fd33c3d959e0" target="species:turtles">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
-    <edge source="case:0ad129f78ad0" target="location:hong_kong">
+    <edge source="case:fd33c3d959e0" target="location:hong_kong">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
-    <edge source="case:0ad129f78ad0" target="mode:air">
+    <edge source="case:fd33c3d959e0" target="mode:air">
       <data key="d13">via</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
-    <edge source="case:0ad129f78ad0" target="commodity:turtles-turtles">
+    <edge source="case:fd33c3d959e0" target="commodity:turtles-turtles">
       <data key="d13">seized</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
-    <edge source="outlet:巴士的報" target="case:0ad129f78ad0">
+    <edge source="outlet:巴士的報" target="case:fd33c3d959e0">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-09</data>
       <data key="d16">2026-12-09</data>
-      <data key="d17">0ad129f78ad0</data>
+      <data key="d17">fd33c3d959e0</data>
     </edge>
     <edge source="outlet:巴士的報" target="case:f6392ee31abd">
       <data key="d13">reported</data>
@@ -63584,40 +63992,40 @@
       <data key="d16">2026-05-25</data>
       <data key="d17">0e5510e3a5c2</data>
     </edge>
-    <edge source="case:ded8b8554bf6" target="species:wildlife_general">
+    <edge source="case:fcdca46bb18a" target="species:wildlife_general">
       <data key="d13">involves</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
-    <edge source="case:ded8b8554bf6" target="location:mérida">
+    <edge source="case:fcdca46bb18a" target="location:mérida">
       <data key="d13">occurred_at</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="location:mérida" target="location:yucatán">
       <data key="d13">within</data>
       <data key="d14">3</data>
       <data key="d15">2024-05-25</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6;b404d908a395;3d3d8b430ade</data>
+      <data key="d17">fcdca46bb18a;b404d908a395;3d3d8b430ade</data>
     </edge>
-    <edge source="outlet:ángulo_7" target="case:ded8b8554bf6">
+    <edge source="outlet:ángulo_7" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
-    <edge source="outlet:gob_mx" target="case:ded8b8554bf6">
+    <edge source="outlet:gob_mx" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">4</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6;ded8b8554bf6;ded8b8554bf6;ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a;fcdca46bb18a;fcdca46bb18a;fcdca46bb18a</data>
     </edge>
     <edge source="outlet:gob_mx" target="case:617c0bf2ea06">
       <data key="d13">reported</data>
@@ -63864,26 +64272,26 @@
       <data key="d16">2024-06-08</data>
       <data key="d17">01f2b8bbc173</data>
     </edge>
-    <edge source="outlet:quintana_roo_hoy" target="case:ded8b8554bf6">
+    <edge source="outlet:quintana_roo_hoy" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
-    <edge source="outlet:quadratin_chiapas" target="case:ded8b8554bf6">
+    <edge source="outlet:quadratin_chiapas" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
-    <edge source="outlet:quadratín_michoacán" target="case:ded8b8554bf6">
+    <edge source="outlet:quadratín_michoacán" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="outlet:quadratín_michoacán" target="case:dfdae43307f2">
       <data key="d13">reported</data>
@@ -63892,12 +64300,12 @@
       <data key="d16">2026-10-03</data>
       <data key="d17">dfdae43307f2</data>
     </edge>
-    <edge source="outlet:noticieros_cadena_rasa" target="case:ded8b8554bf6">
+    <edge source="outlet:noticieros_cadena_rasa" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="outlet:noticieros_cadena_rasa" target="case:cfa3b2b6a1c9">
       <data key="d13">reported</data>
@@ -63906,19 +64314,19 @@
       <data key="d16">2026-11-11</data>
       <data key="d17">cfa3b2b6a1c9;cfa3b2b6a1c9</data>
     </edge>
-    <edge source="outlet:contraréplica" target="case:ded8b8554bf6">
+    <edge source="outlet:contraréplica" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
-    <edge source="outlet:por_esto!" target="case:ded8b8554bf6">
+    <edge source="outlet:por_esto!" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="outlet:por_esto!" target="case:b404d908a395">
       <data key="d13">reported</data>
@@ -63934,12 +64342,12 @@
       <data key="d16">2026-09-18</data>
       <data key="d17">d3901d7d8650</data>
     </edge>
-    <edge source="outlet:mvs_noticias" target="case:ded8b8554bf6">
+    <edge source="outlet:mvs_noticias" target="case:fcdca46bb18a">
       <data key="d13">reported</data>
       <data key="d14">1</data>
       <data key="d15">2026-12-07</data>
       <data key="d16">2026-12-07</data>
-      <data key="d17">ded8b8554bf6</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="outlet:mvs_noticias" target="case:86ef231bbb7b">
       <data key="d13">reported</data>
@@ -63947,6 +64355,13 @@
       <data key="d15">2026-08-15</data>
       <data key="d16">2026-08-15</data>
       <data key="d17">86ef231bbb7b</data>
+    </edge>
+    <edge source="outlet:quadratín_tabasco" target="case:fcdca46bb18a">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2026-12-07</data>
+      <data key="d16">2026-12-07</data>
+      <data key="d17">fcdca46bb18a</data>
     </edge>
     <edge source="case:7fce75f9221e" target="species:red_sanders">
       <data key="d13">involves</data>
@@ -70381,48 +70796,6 @@
       <data key="d16">2026-02-27</data>
       <data key="d17">a784b354c265</data>
     </edge>
-    <edge source="outlet:moneycontrol.com" target="case:c7cd56afae2e">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-11-27</data>
-      <data key="d16">2026-11-27</data>
-      <data key="d17">c7cd56afae2e</data>
-    </edge>
-    <edge source="outlet:moneycontrol.com" target="case:f5aa34894d6d">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-11-12</data>
-      <data key="d16">2026-11-12</data>
-      <data key="d17">f5aa34894d6d;f5aa34894d6d</data>
-    </edge>
-    <edge source="outlet:moneycontrol.com" target="case:302ad7422006">
-      <data key="d13">reported</data>
-      <data key="d14">3</data>
-      <data key="d15">2026-11-10</data>
-      <data key="d16">2026-11-10</data>
-      <data key="d17">302ad7422006;302ad7422006;302ad7422006</data>
-    </edge>
-    <edge source="outlet:moneycontrol.com" target="case:b4418474a61c">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-09-23</data>
-      <data key="d16">2026-09-23</data>
-      <data key="d17">b4418474a61c;b4418474a61c</data>
-    </edge>
-    <edge source="outlet:moneycontrol.com" target="case:7d9b1bd94a03">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-09-05</data>
-      <data key="d16">2026-09-05</data>
-      <data key="d17">7d9b1bd94a03;7d9b1bd94a03</data>
-    </edge>
-    <edge source="outlet:moneycontrol.com" target="case:7c4cc3079b9c">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-08-15</data>
-      <data key="d16">2026-08-15</data>
-      <data key="d17">7c4cc3079b9c</data>
-    </edge>
     <edge source="case:acf95c6d0e0a" target="species:tiger">
       <data key="d13">involves</data>
       <data key="d14">1</data>
@@ -74217,139 +74590,6 @@
       <data key="d16">2026-11-18</data>
       <data key="d17">c48af6d0697c</data>
     </edge>
-    <edge source="outlet:the_citizen" target="case:c48af6d0697c">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-11-18</data>
-      <data key="d16">2026-11-18</data>
-      <data key="d17">c48af6d0697c;c48af6d0697c</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:81137b5068f2">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-11-14</data>
-      <data key="d16">2026-11-14</data>
-      <data key="d17">81137b5068f2</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:d0cfbe29710e">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-11-07</data>
-      <data key="d16">2026-11-07</data>
-      <data key="d17">d0cfbe29710e</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:914cd32203d3">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-11-06</data>
-      <data key="d16">2026-11-06</data>
-      <data key="d17">914cd32203d3</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:02af4581159d">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-21</data>
-      <data key="d16">2026-10-21</data>
-      <data key="d17">02af4581159d</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:5bddaa555c89">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-20</data>
-      <data key="d16">2026-10-20</data>
-      <data key="d17">5bddaa555c89</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:60586b751e41">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-03</data>
-      <data key="d16">2026-10-03</data>
-      <data key="d17">60586b751e41</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:e2dfd39b978e">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-09-02</data>
-      <data key="d16">2026-09-02</data>
-      <data key="d17">e2dfd39b978e</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:21ec4222ac8c">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-07-24</data>
-      <data key="d16">2026-07-24</data>
-      <data key="d17">21ec4222ac8c;21ec4222ac8c</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:7ef05d4f3767">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-07-02</data>
-      <data key="d16">2026-07-02</data>
-      <data key="d17">7ef05d4f3767</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:8ce4aed6e2d0">
-      <data key="d13">reported</data>
-      <data key="d14">2</data>
-      <data key="d15">2026-06-17</data>
-      <data key="d16">2026-06-17</data>
-      <data key="d17">8ce4aed6e2d0;8ce4aed6e2d0</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:009a67bb3b84">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-05-29</data>
-      <data key="d16">2026-05-29</data>
-      <data key="d17">009a67bb3b84</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:16d9a8fdc651">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-05-29</data>
-      <data key="d16">2026-05-29</data>
-      <data key="d17">16d9a8fdc651</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:6fa6de0cf5d5">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-05-26</data>
-      <data key="d16">2026-05-26</data>
-      <data key="d17">6fa6de0cf5d5</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:39064b44fef3">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-04-14</data>
-      <data key="d16">2026-04-14</data>
-      <data key="d17">39064b44fef3</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:b63cbabd36a9">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-02-25</data>
-      <data key="d16">2026-02-25</data>
-      <data key="d17">b63cbabd36a9</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:0e0cdb3ebe8e">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2025-12-02</data>
-      <data key="d16">2025-12-02</data>
-      <data key="d17">0e0cdb3ebe8e</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:5f14f2abe12a">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2025-03-18</data>
-      <data key="d16">2025-03-18</data>
-      <data key="d17">5f14f2abe12a</data>
-    </edge>
-    <edge source="outlet:the_citizen" target="case:2adf6928d8d8">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2025-02-04</data>
-      <data key="d16">2025-02-04</data>
-      <data key="d17">2adf6928d8d8</data>
-    </edge>
     <edge source="outlet:mail_&amp;_guardian" target="case:c48af6d0697c">
       <data key="d13">reported</data>
       <data key="d14">2</data>
@@ -77156,6 +77396,13 @@
       <data key="d15">2026-10-08</data>
       <data key="d16">2026-10-08</data>
       <data key="d17">54ab8fa8023b;54ab8fa8023b</data>
+    </edge>
+    <edge source="outlet:tribune_online" target="case:0c1d4d7dc645">
+      <data key="d13">reported</data>
+      <data key="d14">1</data>
+      <data key="d15">2024-05-24</data>
+      <data key="d16">2024-05-24</data>
+      <data key="d17">0c1d4d7dc645</data>
     </edge>
     <edge source="case:4d02a9cc31e6" target="species:elephant">
       <data key="d13">involves</data>
@@ -82168,27 +82415,6 @@
       <data key="d15">2026-10-26</data>
       <data key="d16">2026-10-26</data>
       <data key="d17">073731eb06fd</data>
-    </edge>
-    <edge source="outlet:daily_trust" target="case:073731eb06fd">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-26</data>
-      <data key="d16">2026-10-26</data>
-      <data key="d17">073731eb06fd</data>
-    </edge>
-    <edge source="outlet:daily_trust" target="case:54ab8fa8023b">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-10-08</data>
-      <data key="d16">2026-10-08</data>
-      <data key="d17">54ab8fa8023b</data>
-    </edge>
-    <edge source="outlet:daily_trust" target="case:e9e15b582e48">
-      <data key="d13">reported</data>
-      <data key="d14">1</data>
-      <data key="d15">2026-06-15</data>
-      <data key="d16">2026-06-15</data>
-      <data key="d17">e9e15b582e48</data>
     </edge>
     <edge source="case:bf58feaee171" target="species:primates">
       <data key="d13">involves</data>
@@ -132484,6 +132710,20 @@
       <data key="d15">2024-05-25</data>
       <data key="d16">2024-05-25</data>
       <data key="d17">3d3d8b430ade</data>
+    </edge>
+    <edge source="case:0c1d4d7dc645" target="species:wildlife_general">
+      <data key="d13">involves</data>
+      <data key="d14">1</data>
+      <data key="d15">2024-05-24</data>
+      <data key="d16">2024-05-24</data>
+      <data key="d17">0c1d4d7dc645</data>
+    </edge>
+    <edge source="case:0c1d4d7dc645" target="location:vietnam">
+      <data key="d13">occurred_at</data>
+      <data key="d14">1</data>
+      <data key="d15">2024-05-24</data>
+      <data key="d16">2024-05-24</data>
+      <data key="d17">0c1d4d7dc645</data>
     </edge>
     <edge source="case:05e0b87ddea8" target="species:rhino">
       <data key="d13">involves</data>
